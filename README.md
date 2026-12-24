@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0633-sum-of-square-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1137-n-th-tribonacci-number) |
@@ -434,4 +435,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0509-fibonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1137-n-th-tribonacci-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
