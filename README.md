@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2206-divide-array-into-equal-pairs](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2262-total-appeal-of-a-string](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2262-total-appeal-of-a-string) |
 | [2506-count-pairs-of-similar-strings](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2506-count-pairs-of-similar-strings) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2869-minimum-operations-to-collect-elements) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2262-total-appeal-of-a-string](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2262-total-appeal-of-a-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2278-percentage-of-letter-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2390-removing-stars-from-a-string) |
 | [2506-count-pairs-of-similar-strings](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2506-count-pairs-of-similar-strings) |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0509-fibonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1137-n-th-tribonacci-number) |
+| [2262-total-appeal-of-a-string](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2262-total-appeal-of-a-string) |
 ## Memoization
 |  |
 | ------- |
