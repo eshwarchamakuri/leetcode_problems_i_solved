@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0189-rotate-array](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0234-palindrome-linked-list) |
 | [0633-sum-of-square-numbers](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0633-sum-of-square-numbers) |
@@ -408,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0234-palindrome-linked-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0234-palindrome-linked-list) |
