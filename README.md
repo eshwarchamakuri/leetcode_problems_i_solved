@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0672-bulb-switcher-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1137-n-th-tribonacci-number) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0672-bulb-switcher-ii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [2206-divide-array-into-equal-pairs](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/2206-divide-array-into-equal-pairs) |
@@ -464,4 +466,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0023-merge-k-sorted-lists) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
