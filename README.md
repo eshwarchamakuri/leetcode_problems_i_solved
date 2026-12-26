@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0319-bulb-switcher) |
+| [0445-add-two-numbers-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0633-sum-of-square-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0672-bulb-switcher-ii) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0445-add-two-numbers-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0092-reverse-linked-list-ii) |
 | [0234-palindrome-linked-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0328-odd-even-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0445-add-two-numbers-ii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
