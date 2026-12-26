@@ -430,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0445-add-two-numbers-ii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+| [1669-merge-in-between-linked-lists](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1669-merge-in-between-linked-lists) |
 ## Recursion
 |  |
 | ------- |
