@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1232-check-if-it-is-a-straight-line](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1360-number-of-days-between-two-dates](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1360-number-of-days-between-two-dates) |
 | [1512-number-of-good-pairs](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1512-number-of-good-pairs) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1742-maximum-number-of-balls-in-a-box) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1021-remove-outermost-parentheses) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1360-number-of-days-between-two-dates](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1360-number-of-days-between-two-dates) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1678-goal-parser-interpretation](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/1678-goal-parser-interpretation) |
