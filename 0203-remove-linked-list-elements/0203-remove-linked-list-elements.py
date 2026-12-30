@@ -4,9 +4,9 @@
 #         self.val = val
 #         self.next = next
 def found(head,val):
-    empty_node=ListNode(0)
-    empty_node.next=head
-    prev=empty_node
+    new_node=ListNode(0)
+    new_node.next=head
+    prev=new_node
     temp=head
     while temp is not None:
         if temp.val==val:
@@ -14,7 +14,7 @@ def found(head,val):
         else:
             prev=temp
         temp=temp.next
-    return empty_node.next
+    return new_node.next
         
 
 class Solution:
