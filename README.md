@@ -409,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0445-add-two-numbers-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -499,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0094-binary-tree-inorder-traversal) |
 | [0672-bulb-switcher-ii](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
@@ -512,4 +514,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0278-first-bad-version) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/eshwarchamakuri/leetcode_problems_i_solved/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
